@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -53,15 +54,17 @@ export function Navbar() {
         {/* Main navigation bar */}
         <nav
           aria-label="Primary Navigation"
-          className="flex w-full items-center justify-between px-6 py-3.5 sm:px-10 lg:px-12"
+          className="flex w-full items-center justify-between px-6 py-2 sm:px-10 lg:px-12"
         >
-          <Link href="/" className="group flex items-baseline gap-3">
-            <span className="text-3xl font-extrabold tracking-tight text-[#009FE3] lowercase">
-              bmv
-            </span>
-            <span className="hidden text-xs font-medium tracking-wider text-[#5A6069] uppercase sm:inline">
-              engineers &amp; precision
-            </span>
+          <Link href="/" className="group flex items-center gap-3">
+            <Image
+              src="/images/bmv-logo.png"
+              alt="BMV Engineers — Built Mech Volte"
+              width={495}
+              height={395}
+              priority
+              className="h-11 w-auto transition-transform duration-200 group-hover:scale-105 sm:h-12"
+            />
           </Link>
 
           {/* Center uppercase links (Desktop) */}
@@ -161,14 +164,15 @@ export function Navbar() {
               <Link
                 href="/"
                 onClick={() => setMenuOpen(false)}
-                className="flex items-baseline gap-2"
+                className="flex items-center"
               >
-                <span className="text-3xl font-extrabold tracking-tight text-[#009FE3] lowercase">
-                  bmv
-                </span>
-                <span className="text-[10px] font-medium tracking-widest text-zinc-400 uppercase">
-                  engineers
-                </span>
+                <Image
+                  src="/images/bmv-logo-dark.png"
+                  alt="BMV Engineers — Built Mech Volte"
+                  width={495}
+                  height={395}
+                  className="h-11 w-auto"
+                />
               </Link>
 
               <button

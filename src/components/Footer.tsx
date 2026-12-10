@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
@@ -212,9 +213,15 @@ export function Footer() {
             </span>
           </div>
 
-          <div className="text-5xl font-extrabold tracking-tight text-[#009FE3] lowercase sm:text-7xl">
-            bmv
-          </div>
+          <Link href="/" aria-label="BMV Engineers Home">
+            <Image
+              src="/images/bmv-logo-dark.png"
+              alt="BMV Engineers — Built Mech Volte"
+              width={495}
+              height={395}
+              className="h-20 w-auto sm:h-24"
+            />
+          </Link>
         </Reveal>
 
         {/* Bottom Copyright + Social Circles */}

@@ -69,8 +69,8 @@ export const metadata: Metadata = {
     images: ["/images/cnc-machining.jpg"],
   },
   icons: {
-    icon: "/favicon.ico",
-    apple: "/logo192.png",
+    icon: "/images/bmv-logo.png",
+    apple: "/images/bmv-logo.png",
   },
 };
 
