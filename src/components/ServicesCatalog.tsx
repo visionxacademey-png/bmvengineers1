@@ -77,7 +77,7 @@ export function ServicesCatalog() {
               key={service.id}
               variant="scale"
               delay={(idx % 3) * 80}
-              className="flex"
+              className="flex h-full"
             >
               <article
                 id={service.id}

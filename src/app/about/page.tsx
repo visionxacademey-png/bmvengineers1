@@ -111,8 +111,8 @@ export default function AboutPage() {
 
       {/* Vision & Mission */}
       <section className="border-y border-[#E4E6E8] bg-[#F4F5F6] py-16">
-        <div className="grid w-full grid-cols-1 gap-6 px-6 sm:px-10 md:grid-cols-2 lg:px-12">
-          <Reveal variant="up">
+        <div className="grid w-full grid-cols-1 items-stretch gap-6 px-6 sm:px-10 md:grid-cols-2 lg:px-12">
+          <Reveal variant="up" className="h-full">
             <div className="h-full rounded-2xl border border-[#E4E6E8] bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#009FE3] hover:shadow-lg hover:shadow-black/5">
               <span className="font-mono-tech text-[11px] font-semibold text-[#009FE3]">
                 01 / VISION
@@ -128,7 +128,7 @@ export default function AboutPage() {
             </div>
           </Reveal>
 
-          <Reveal variant="up" delay={100}>
+          <Reveal variant="up" delay={100} className="h-full">
             <div className="h-full rounded-2xl border border-[#E4E6E8] bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#009FE3] hover:shadow-lg hover:shadow-black/5">
               <span className="font-mono-tech text-[11px] font-semibold text-[#009FE3]">
                 02 / MISSION
@@ -156,9 +156,9 @@ export default function AboutPage() {
             </h2>
           </Reveal>
 
-          <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {VALUES.map((val, idx) => (
-              <Reveal key={val.title} variant="up" delay={idx * 75}>
+              <Reveal key={val.title} variant="up" delay={idx * 75} className="h-full">
                 <div className="h-full rounded-2xl bg-[#F4F5F6] p-6 transition-all duration-300 hover:-translate-y-1 hover:bg-[#EAECEF]">
                   <span className="font-mono-tech text-xs font-bold text-[#009FE3]">
                     0{idx + 1}
@@ -174,7 +174,7 @@ export default function AboutPage() {
             ))}
           </div>
 
-          <Reveal variant="up" delay={100}>
+          <Reveal variant="up" delay={100} className="h-full">
             <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#E4E6E8] bg-[#F4F5F6] p-7 sm:flex-row sm:items-center">
               <div>
                 <p className="text-[11px] font-semibold tracking-wider text-[#009FE3] uppercase">

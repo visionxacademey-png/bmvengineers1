@@ -65,16 +65,17 @@ export default function HomePage() {
                   </h3>
                 </Reveal>
 
-                <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:col-span-8">
+                <div className="grid grid-cols-2 items-stretch gap-3 sm:grid-cols-3 lg:col-span-8">
                   {group.items.map((service, idx) => (
                     <Reveal
                       key={service.id}
                       variant="scale"
                       delay={idx * 75}
+                      className="h-full"
                     >
                       <Link
                         href={`/services#${service.id}`}
-                        className="group flex flex-col rounded-xl bg-[#F4F5F6] p-3 transition-all duration-300 hover:-translate-y-1 hover:bg-[#EAECEF] hover:shadow-md hover:shadow-black/5"
+                        className="group flex h-full flex-col rounded-xl bg-[#F4F5F6] p-3 transition-all duration-300 hover:-translate-y-1 hover:bg-[#EAECEF] hover:shadow-md hover:shadow-black/5"
                       >
                         <div className="relative aspect-[16/10] w-full overflow-hidden rounded-lg bg-white">
                           <Image
@@ -106,12 +107,17 @@ export default function HomePage() {
             </h2>
           </Reveal>
 
-          <div className="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-7 grid grid-cols-1 items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {ROLE_CARDS.map((role, idx) => (
-              <Reveal key={role.label} variant="up" delay={idx * 65}>
+              <Reveal
+                key={role.label}
+                variant="up"
+                delay={idx * 65}
+                className="h-full"
+              >
                 <Link
                   href={`/contact?service=${encodeURIComponent(role.service)}`}
-                  className="group flex items-center justify-between rounded-xl bg-[#F4F5F6] px-5 py-4 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#EAECEF]"
+                  className="group flex h-full items-center justify-between rounded-xl bg-[#F4F5F6] px-5 py-4 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#EAECEF]"
                 >
                   <span className="text-[11px] font-semibold tracking-[0.14em] text-[#111214] uppercase transition-colors group-hover:text-[#009FE3]">
                     {role.label}
@@ -201,31 +207,38 @@ export default function HomePage() {
             </Link>
           </Reveal>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div className="mt-8 grid grid-cols-1 items-stretch gap-6 md:grid-cols-3">
             {HIGHLIGHTS.map((item, idx) => (
-              <Reveal key={item.title} variant="up" delay={idx * 90}>
-                <article className="group flex flex-col">
-                  <Link
-                    href={item.href}
-                    className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-[#F4F5F6]"
-                  >
-                    <Image
-                      src={item.image}
-                      alt={item.title}
-                      fill
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <span className="absolute top-3 left-3 rounded-full bg-[#009FE3] px-3 py-1 text-[10px] font-semibold tracking-wider text-white uppercase">
-                      {item.tag}
-                    </span>
-                  </Link>
+              <Reveal
+                key={item.title}
+                variant="up"
+                delay={idx * 90}
+                className="h-full"
+              >
+                <article className="group flex h-full flex-col justify-between">
+                  <div>
+                    <Link
+                      href={item.href}
+                      className="relative block aspect-[16/10] overflow-hidden rounded-2xl bg-[#F4F5F6]"
+                    >
+                      <Image
+                        src={item.image}
+                        alt={item.title}
+                        fill
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <span className="absolute top-3 left-3 rounded-full bg-[#009FE3] px-3 py-1 text-[10px] font-semibold tracking-wider text-white uppercase">
+                        {item.tag}
+                      </span>
+                    </Link>
 
-                  <h3 className="mt-4 text-sm font-semibold tracking-wide text-[#111214] uppercase transition-colors group-hover:text-[#009FE3]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#5A6069]">
-                    {item.summary}
-                  </p>
+                    <h3 className="mt-4 text-sm font-semibold tracking-wide text-[#111214] uppercase transition-colors group-hover:text-[#009FE3]">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 text-xs leading-relaxed text-[#5A6069]">
+                      {item.summary}
+                    </p>
+                  </div>
                   <Link
                     href={item.href}
                     className="mt-3 inline-flex items-center gap-0.5 text-[10px] font-semibold tracking-wider text-[#111214] uppercase transition-colors hover:text-[#009FE3]"

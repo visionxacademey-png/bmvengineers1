@@ -270,9 +270,9 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
             </h2>
           </Reveal>
 
-          <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
+          <div className="mt-8 grid grid-cols-1 items-stretch gap-5 md:grid-cols-3">
             {PROCESS_STEPS.map((item, idx) => (
-              <Reveal key={item.step} variant="up" delay={idx * 90}>
+              <Reveal key={item.step} variant="up" delay={idx * 90} className="h-full">
                 <div className="h-full rounded-2xl border border-[#E4E6E8] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#009FE3] hover:shadow-lg hover:shadow-black/5">
                   <span className="font-mono-tech text-xs font-bold text-[#009FE3]">
                     STEP {item.step}

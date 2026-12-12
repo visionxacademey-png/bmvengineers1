@@ -112,8 +112,8 @@ export const SERVICES: ServiceItem[] = [
     title: "Safety Services",
     category: "QA/QC & Safety",
     featured: true,
-    image: "/images/industrial-plant.jpg",
-    imageAlt: "Engineer wearing safety helmet supervising industrial site work",
+    image: "/images/safety-services.jpg",
+    imageAlt: "Construction safety hard hat, protective gloves, and high-visibility vest",
     shortDescription:
       "Proactive HSE engineering, risk assessments, and site safety compliance.",
     description:
@@ -170,8 +170,8 @@ export const SERVICES: ServiceItem[] = [
     code: "BLD-06",
     title: "MEP & HVAC",
     category: "Building & MEP",
-    image: "/images/industrial-plant.jpg",
-    imageAlt: "Mechanical piping and facility MEP systems",
+    image: "/images/mep-hvac.jpg",
+    imageAlt: "Industrial chiller plant piping and HVAC mechanical room",
     shortDescription:
       "Integrated mechanical, electrical, plumbing, and climate control systems.",
     description:
@@ -189,8 +189,8 @@ export const SERVICES: ServiceItem[] = [
     code: "BLD-07",
     title: "Building Services",
     category: "Building & MEP",
-    image: "/images/construction-crane.jpg",
-    imageAlt: "Commercial building construction and engineering services",
+    image: "/images/building-services.jpg",
+    imageAlt: "Modern commercial building glass and concrete facade",
     shortDescription:
       "Integrated facility engineering for efficiency, durability, and lifecycle value.",
     description:
@@ -227,8 +227,8 @@ export const SERVICES: ServiceItem[] = [
     code: "DSN-09",
     title: "Landscaping & Development",
     category: "Design & Build",
-    image: "/images/architecture-concrete.jpg",
-    imageAlt: "Architectural concrete structure and site development",
+    image: "/images/landscaping.jpg",
+    imageAlt: "Modern landscaped stone courtyard, planters, and site development",
     shortDescription:
       "Sustainable exterior environments, grading, and civil site development.",
     description:
@@ -273,7 +273,7 @@ export const HERO_SLIDES = [
     tabLabel: "SAFETY SERVICES",
     eyebrow: "OCCUPATIONAL HSE",
     title: "SAFETY SERVICES",
-    image: "/images/industrial-plant.jpg",
+    image: "/images/safety-services.jpg",
     href: "/services#safety-services",
   },
   {
@@ -289,7 +289,7 @@ export const HERO_SLIDES = [
     tabLabel: "COMPANY",
     eyebrow: "ABOUT US",
     title: "BMV ENGINEERS",
-    image: "/images/architecture-concrete.jpg",
+    image: "/images/building-services.jpg",
     href: "/about",
   },
 ];
@@ -301,7 +301,7 @@ export const INSPIRE_TABS = [
     title: "SAFETY SERVICES",
     description:
       "Protecting workforces on site and in industrial plants through HIRA audits, method statement verification, and active HSE governance.",
-    image: "/images/industrial-plant.jpg",
+    image: "/images/safety-services.jpg",
     href: "/services#safety-services",
   },
   {
@@ -328,7 +328,7 @@ export const INSPIRE_TABS = [
     title: "MEP, HVAC & ARCHITECTURE",
     description:
       "Integrated mechanical, electrical, plumbing, and interior solutions designed for long-term building performance.",
-    image: "/images/architecture-concrete.jpg",
+    image: "/images/mep-hvac.jpg",
     href: "/services#mep-hvac",
   },
 ];
@@ -401,8 +401,8 @@ export const HIGHLIGHTS = [
     title: "INTEGRATED CIVIL, MEP & BUILDING SERVICES",
     summary:
       "Coordinated structural QA/QC, HVAC commissioning, and architectural fit-outs under one accountable engineering team.",
-    image: "/images/construction-crane.jpg",
-    href: "/services#civil-qa-qc",
+    image: "/images/building-services.jpg",
+    href: "/services#building-services",
   },
 ];
 

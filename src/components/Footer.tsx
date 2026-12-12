@@ -20,7 +20,7 @@ export function Footer() {
 
   return (
     <footer className="bg-[#0D0E10] text-white">
-      <div className="mx-auto max-w-7xl px-6 pt-20 pb-10 lg:px-8">
+      <div className="w-full px-6 pt-20 pb-10 sm:px-10 lg:px-12">
         {/* Top giant Martor-style CTA header */}
         <Reveal variant="up" className="border-b border-white/10 pb-14">
           <h2 className="text-3xl leading-[1.1] font-light tracking-wide uppercase sm:text-5xl">
